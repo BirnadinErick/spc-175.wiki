@@ -6,21 +6,21 @@ and/or announcements from the College Administration. Thus following functional
 requirements are to be satisfied:
 
 - A blog with following features
-  - [] read post
-  - [] commnet/upvote
-  - [] check upcoming events
-  - [] a news channel/medium for students
+  - [ ] read post
+  - [ ] commnet/upvote
+  - [ ] check upcoming events
+  - [ ] a news channel/medium for students
 - A showcase a.k.a. a portfolio of the College
-  - [] academics
-  - [] sports
-  - [] societies
-  - [] facilities
+  - [ ] academics
+  - [ ] sports
+  - [ ] societies
+  - [ ] facilities
 - A central hub for Alumini
-  - [] Global Patrician Forum
-  - [] Individual contry-based catalogue
+  - [ ] Global Patrician Forum
+  - [ ] Individual contry-based catalogue
 - A portal for donations
-  - [] Initiating/Voting
-  - [] collabrating
+  - [ ] Initiating/Voting
+  - [ ] collabrating
 
 More would be added as the service mature, but once added so service can be retired!
 This is to keep a steady charishma to the Site.
